@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { DannysCard } from "@/components/DannysCard";
 interface FooterProps {
   data: any;
   theme: any;
@@ -93,88 +94,7 @@ export function FooterSection({ data, theme }: FooterProps) {
         </div>
 
         {/* Lado derecho - Contact Card del Diseñador */}
-        <a
-          href="https://wa.me/59168183484?text=Hola%20Daniela!%20Me%20gustaría%20saber%20más%20sobre%20tus%20diseños%20de%20invitaciones%20digitales."
-          target="_blank"
-          rel="noopener noreferrer"
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            gap: '1.5rem',
-            padding: '0.47rem 1.75rem',
-            backgroundColor: 'rgba(255, 255, 255, 0.05)',
-            backdropFilter: 'blur(10px)',
-            WebkitBackdropFilter: 'blur(10px)',
-            border: '1px solid rgba(255, 255, 255, 0.2)',
-            borderRadius: '20px',
-            textDecoration: 'none',
-            maxWidth: '380px',
-            width: '100%',
-            transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
-          }}
-          onMouseEnter={(e) => {
-            e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.5)';
-            e.currentTarget.style.transform = 'translateY(-4px)';
-            e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
-          }}
-          onMouseLeave={(e) => {
-            e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.2)';
-            e.currentTarget.style.transform = 'none';
-            e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.05)';
-          }}
-        >
-          {/* Detalles del ticket */}
-          <div style={{ display: 'flex', flexDirection: 'column', textAlign: 'left', minWidth: 0 }}>
-            <span style={{ fontSize: '0.5rem', fontFamily: 'var(--font-dm-mono)', fontWeight: 800, color: 'rgba(255,255,255,0.6)', textTransform: 'uppercase', letterSpacing: '0.2em' }}>
-              Digital Invitation Design
-            </span>
-            <span style={{ fontSize: '1rem', fontFamily: 'var(--font-sans)', fontWeight: 900, color: '#FFFFFF', textTransform: 'uppercase', marginTop: '4px', letterSpacing: '0.02em' }}>
-              Daniela Miranda
-            </span>
-            <span style={{ fontSize: '0.7rem', fontFamily: 'var(--font-sans)', color: 'rgba(255,255,255,0.8)', marginTop: '4px', fontWeight: 500 }}>
-              ¿Quieres una invitación como esta?
-            </span>
-          </div>
-
-          {/* Botón de Acción */}
-          <div
-            style={{
-              backgroundColor: '#FFFFFF',
-              color: '#111111',
-              padding: '0.6rem 1.2rem',
-              borderRadius: '24px',
-              fontSize: '0.75rem',
-              fontWeight: 700,
-              fontFamily: 'var(--font-sans)',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '6px',
-              flexShrink: 0,
-              transition: 'all 0.3s ease',
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.backgroundColor = theme.colors.gold;
-              e.currentTarget.style.color = '#FFFFFF';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.backgroundColor = '#FFFFFF';
-              e.currentTarget.style.color = '#111111';
-            }}
-          >
-            <span>Escribir</span>
-            <svg
-              width="12"
-              height="12"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="3"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-            </svg>
-          </div>
-        </a>
+        <DannysCard contactHref="https://wa.me/59168183484?text=Hola%20Daniela!%20Me%20gustaría%20saber%20más%20sobre%20tus%20diseños%20de%20invitaciones%20digitales." ink="#fff" label="rgba(255,255,255,0.6)" surface="rgba(255,255,255,0.05)" border="rgba(255,255,255,0.2)" button="#fff" buttonText="#111" glass />
       </div>
     </footer>
   );
